@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+*.pdf
+check_key.py
+test_hf.py
+test_groq.py
+test_groq2.py
