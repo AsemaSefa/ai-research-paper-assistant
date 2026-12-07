@@ -15,9 +15,13 @@ TARGET_WORDS = 150   # approximate chunk size
 N_CHUNKS = 5         # chunks passed to the LLM
 
 SYSTEM_PROMPT = (
+    
     "You answer questions about a research paper using only the context provided. "
-    "If the context does not contain the answer, say so. Be concise and accurate."
-)
+    "If the context does not contain the answer, say so. Be concise and accurate. "
+    "Keep any conditions the paper attaches to a claim. "
+    "Write math in plain text (for example PE(pos, 2i) = sin(pos / 10000^(2i/d_model))), "
+    "never in LaTeX."
+    )
 
 HEADING = re.compile(r"\d{1,2}(?:\.\d{1,2})*\s+[A-Z][A-Za-z0-9 ,&()\-–]*")
 
