@@ -37,16 +37,18 @@ Then run `streamlit run app.py`.
 
 ## Evaluation
 
-Tested on *Attention Is All You Need*. I first built the generator with FLAN-T5-base (local), then switched to a hosted LLM.
+Tested on _Attention Is All You Need_. I first built the generator with FLAN-T5-base (local), then switched to a hosted LLM.
 
-| Question | FLAN-T5-base | Groq gpt-oss-20b |
-|---|---|---|
-| Why does the Transformer use positional encoding? | Good | Good |
-| What is the purpose of multi-head attention? | Wrong focus (described encoder-decoder attention) | Good |
-| How does the decoder prevent attending to future positions? | Correct but terse | Good, complete |
-| Why is self-attention faster than recurrent layers? | Correct condition, incomplete | Complete on parallelism, but overclaims on per-layer complexity |
+| Question                                                    | FLAN-T5-base                                      | Groq gpt-oss-20b                                                |
+| ----------------------------------------------------------- | ------------------------------------------------- | --------------------------------------------------------------- |
+| Why does the Transformer use positional encoding?           | Good                                              | Good                                                            |
+| What is the purpose of multi-head attention?                | Wrong focus (described encoder-decoder attention) | Good                                                            |
+| How does the decoder prevent attending to future positions? | Correct but terse                                 | Good, complete                                                  |
+| Why is self-attention faster than recurrent layers?         | Correct condition, incomplete                     | Complete on parallelism, but overclaims on per-layer complexity |
 
 Also tested on a Tiv-culture paper: definitions and comparisons worked, and a question about Benue State's population correctly returned "the context does not provide" it.
+
+Questions whose answers are not in the paper (for example Benue State's population, or the Tiv word for "farm") correctly returned "the context does not provide" instead of an invented answer.
 
 ## Lessons learned
 
