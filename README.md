@@ -2,7 +2,7 @@
 
 A Retrieval-Augmented Generation (RAG) app that answers questions about a research paper and cites the section and pages each answer came from. Upload a PDF, ask a question, and get a grounded answer with sources.
 
-**Live demo:** <add your Streamlit link here>
+**Live demo:** https://ai-research-papers-assistant.streamlit.app/
 
 ## How it works
 
